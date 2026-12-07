@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+void printhello()
+
+{   
+    cout<<"hello world \n"; 
+}
+int sum(int a,int b){
+    return a+b;
+    
+}
+int main()
+{  
+     cout<<sum(90,99)<<endl;
+     cout<<sum(65,70);
+     
+    
+    return 0;
+}
